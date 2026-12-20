@@ -3,7 +3,7 @@
 This project was built with **Claude Code** (Anthropic) as an AI coding assistant.
 I was the architect and decision-maker; the AI proposed options and wrote code under my direction.
 
-> 📎 Full chat exports and screenshots are in the `docs/ai-chat/` folder.
+> 📎 The full conversation log is in [`docs/ai-chat/conversation_log.md`](docs/ai-chat/conversation_log.md).
 
 ## How the work was directed
 
