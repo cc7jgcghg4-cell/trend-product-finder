@@ -2,6 +2,8 @@
 
 **🔗 Live demo:** <https://cc7jgcghg4-cell-trend-product-finder-app-rgcn5m.streamlit.app/> (opens in any browser, nothing to install)
 
+**📘 Step-by-step usage guide with screenshots:** [USAGE_GUIDE.md](USAGE_GUIDE.md)
+
 A web app that helps **dropshipping sellers find products worth testing**.
 It combines three signals into one **opportunity score (0-100)**:
 
@@ -33,6 +35,8 @@ python -m venv venv
 pip install -r requirements.txt
 ```
 
+> If `pip` is not recognised (common on Windows), use `python -m pip install -r requirements.txt`.
+
 ### API key (optional, only for the AI Analysis tab)
 
 1. Create a key at <https://platform.claude.com> (Settings → API Keys).
@@ -51,6 +55,7 @@ streamlit run app.py
 ```
 
 The app opens in your browser at <http://localhost:8501>.
+If `streamlit` is not recognised, use `python -m streamlit run app.py`.
 
 Run the tests with:
 
@@ -96,6 +101,8 @@ trend-product-finder/
 │   └── ai_analyzer.py      # Claude API call and error handling
 ├── data/demo_products.csv  # Demo data
 ├── tests/test_core.py      # Unit tests (pytest)
+├── docs/                   # Screenshots and the AI conversation log
+├── USAGE_GUIDE.md          # Step-by-step guide with expected results
 ├── requirements.txt
 ├── .env.example            # Template for the API key
 └── AI_COLLABORATION.md     # How GenAI was used in this project
