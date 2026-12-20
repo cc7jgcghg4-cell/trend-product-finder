@@ -1,5 +1,7 @@
 # 🛒 Trend Product Finder
 
+**🔗 Live demo:** <https://cc7jgcghg4-cell-trend-product-finder-app-rgcn5m.streamlit.app/> (opens in any browser, nothing to install)
+
 A web app that helps **dropshipping sellers find products worth testing**.
 It combines three signals into one **opportunity score (0-100)**:
 
